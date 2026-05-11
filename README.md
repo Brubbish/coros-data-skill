@@ -1,3 +1,11 @@
+# Update
+We’re glad to see that Coros now has an official MCP server for ChatGPT and local agents such as OpenClaw. As a result, this repository will no longer be updated.
+
+Details about the MCP server can be found below from Coros’ official account:
+
+尝鲜体验‼️COROS运动数据接入AI分析 MCP 是一个标准... http://xhslink.com/o/2eLKa6kzLFE 
+前往【小红书】看看详情吧~
+
 # COROS Data Skill
 
 A small dual-channel COROS data tool for fetching both:
